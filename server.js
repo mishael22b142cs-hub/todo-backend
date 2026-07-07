@@ -12,7 +12,7 @@ const PORT = 3000;
 app.use(cors());
 app.use(express.json());
 
-const MONGO_URI = 'mongodb+srv://mishaeljoseph:minnu123@todocluster.vgpwe3s.mongodb.net/tododb?appName=TodoCluster';
+const MONGO_URI = process.env.MONGO_URI || 'mongodb+srv://mishaeljoseph:minnu123@todocluster.vgpwe3s.mongodb.net/tododb?appName=TodoCluster';
 
 mongoose.connect(MONGO_URI)
   .then(() => console.log('MongoDB-യുമായി connect ആയി!'))
